@@ -1,1 +1,1 @@
-https://github.com/vernesong/mihomo.git|Prerelease-Alpha|1348c4d2dee81f6941443b3d8b8a78a602b3d89c
+https://github.com/vernesong/mihomo.git|Prerelease-Alpha|15d3fbb6145a21f24d2b645a62c7214584b11e66
